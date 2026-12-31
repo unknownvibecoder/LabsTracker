@@ -1,0 +1,151 @@
+#sql-injection SQLi
+A|retrieve-hidden-data|SQL injection vulnerability in WHERE clause allowing retrieval of hidden data
+A|login-bypass|SQL injection vulnerability allowing login bypass
+P|sql-injection-with-filter-bypass-via-xml-encoding|SQL injection with filter bypass via XML encoding
+#sql-injection/examining-the-database SQLi
+P|querying-database-version-oracle|SQL injection attack, querying the database type and version on Oracle
+P|querying-database-version-mysql-microsoft|SQL injection attack, querying the database type and version on MySQL and Microsoft
+P|listing-database-contents-non-oracle|SQL injection attack, listing the database contents on non-Oracle databases
+P|listing-database-contents-oracle|SQL injection attack, listing the database contents on Oracle
+#sql-injection/union-attacks SQLi
+P|determine-number-of-columns|SQL injection UNION attack, determining the number of columns returned by the query
+P|find-column-containing-text|SQL injection UNION attack, finding a column containing text
+P|retrieve-data-from-other-tables|SQL injection UNION attack, retrieving data from other tables
+P|retrieve-multiple-values-in-single-column|SQL injection UNION attack, retrieving multiple values in a single column
+#sql-injection/blind Blind SQLi
+P|conditional-responses|Blind SQL injection with conditional responses
+P|conditional-errors|Blind SQL injection with conditional errors
+P|sql-injection-visible-error-based|Visible error-based SQL injection
+P|time-delays|Blind SQL injection with time delays
+P|time-delays-info-retrieval|Blind SQL injection with time delays and information retrieval
+P|out-of-band|Blind SQL injection with out-of-band interaction
+#cross-site-scripting/reflected XSS
+A|html-context-nothing-encoded|Reflected XSS into HTML context with nothing encoded
+#cross-site-scripting/stored XSS
+A|html-context-nothing-encoded|Stored XSS into HTML context with nothing encoded
+#cross-site-scripting/dom-based DOM XSS
+A|document-write-sink|DOM XSS in document.write sink using source location.search
+A|innerhtml-sink|DOM XSS in innerHTML sink using source location.search
+A|jquery-href-attribute-sink|DOM XSS in jQuery anchor href attribute sink using location.search source
+A|jquery-selector-hash-change-event|DOM XSS in jQuery selector sink using a hashchange event
+P|dom-xss-reflected|Reflected DOM XSS
+P|dom-xss-stored|Stored DOM XSS
+#cross-site-scripting/contexts XSS
+A|attribute-angle-brackets-html-encoded|Reflected XSS into attribute with angle brackets HTML-encoded
+A|href-attribute-double-quotes-html-encoded|Stored XSS into anchor href attribute with double quotes HTML-encoded
+A|javascript-string-angle-brackets-html-encoded|Reflected XSS into a JavaScript string with angle brackets HTML encoded
+P|html-context-with-most-tags-and-attributes-blocked|Reflected XSS into HTML context with most tags and attributes blocked
+P|html-context-with-all-standard-tags-blocked|Reflected XSS into HTML context with all tags blocked except custom ones
+P|some-svg-markup-allowed|Reflected XSS with some SVG markup allowed
+#cross-site-scripting/exploiting XSS
+P|stealing-cookies|Exploiting cross-site scripting to steal cookies
+P|capturing-passwords|Exploiting cross-site scripting to capture passwords
+P|perform-csrf|Exploiting XSS to bypass CSRF defenses
+#csrf CSRF
+A|no-defenses|CSRF vulnerability with no defenses
+#csrf/bypassing-token-validation CSRF
+P|token-validation-depends-on-request-method|CSRF where token validation depends on request method
+P|token-validation-depends-on-token-being-present|CSRF where token validation depends on token being present
+P|token-not-tied-to-user-session|CSRF where token is not tied to user session
+#clickjacking Clickjacking
+A|basic-csrf-protected|Basic clickjacking with CSRF token protection
+A|prefilled-form-input|Clickjacking with form input data prefilled from a URL parameter
+A|frame-buster-script|Clickjacking with a frame buster script
+#cors CORS
+A|basic-origin-reflection-attack|CORS vulnerability with basic origin reflection
+A|null-origin-whitelisted-attack|CORS vulnerability with trusted null origin
+#xxe XXE
+A|exploiting-xxe-to-retrieve-files|Exploiting XXE using external entities to retrieve files
+A|exploiting-xxe-to-perform-ssrf|Exploiting XXE to perform SSRF attacks
+P|xinclude-attack|Exploiting XInclude to retrieve files
+P|xxe-via-file-upload|Exploiting XXE via image file upload
+#xxe/blind XXE
+P|xxe-with-out-of-band-interaction|Blind XXE with out-of-band interaction
+P|xxe-with-data-retrieval-via-error-messages|Exploiting blind XXE to retrieve data via error messages
+#ssrf SSRF
+A|basic-ssrf-against-localhost|Basic SSRF against the local server
+A|basic-ssrf-against-backend-system|Basic SSRF against another back-end system
+P|ssrf-with-blacklist-filter|SSRF with blacklist-based input filter
+P|ssrf-filter-bypass-via-open-redirection|SSRF with filter bypass via open redirection vulnerability
+#request-smuggling Request Smuggling
+P|basic-cl-te|HTTP request smuggling, basic CL.TE vulnerability
+P|basic-te-cl|HTTP request smuggling, basic TE.CL vulnerability
+P|obfuscating-te-header|HTTP request smuggling, obfuscating the TE header
+#os-command-injection Command Injection
+A|simple|OS command injection, simple case
+P|blind-time-delays|Blind OS command injection with time delays
+P|blind-output-redirection|Blind OS command injection with output redirection
+P|blind-out-of-band|Blind OS command injection with out-of-band interaction
+#server-side-template-injection/exploiting SSTI
+P|server-side-template-injection-basic|Basic server-side template injection
+P|server-side-template-injection-basic-code-context|Basic server-side template injection (code context)
+P|server-side-template-injection-using-documentation|Server-side template injection using documentation
+#file-path-traversal Path Traversal
+A|simple|File path traversal, simple case
+P|absolute-path-bypass|File path traversal, traversal sequences blocked with absolute path bypass
+P|sequences-stripped-non-recursively|File path traversal, traversal sequences stripped non-recursively
+P|superfluous-url-decode|File path traversal, traversal sequences stripped with superfluous URL-decode
+P|validate-start-of-path|File path traversal, validation of start of path
+P|validate-file-extension-null-byte-bypass|File path traversal, validation of file extension with null byte bypass
+#access-control Access Control
+A|unprotected-admin-functionality|Unprotected admin functionality
+A|unprotected-admin-functionality-with-unpredictable-url|Unprotected admin functionality with unpredictable URL
+A|user-role-controlled-by-request-parameter|User role controlled by request parameter
+A|user-role-can-be-modified-in-user-profile|User role can be modified in user profile
+A|user-id-controlled-by-request-parameter|User ID controlled by request parameter
+A|user-id-controlled-by-request-parameter-with-unpredictable-user-ids|User ID controlled by request parameter, with unpredictable user IDs
+A|user-id-controlled-by-request-parameter-with-data-leakage-in-redirect|User ID controlled by request parameter with data leakage in redirect
+A|user-id-controlled-by-request-parameter-with-password-disclosure|User ID controlled by request parameter with password disclosure
+A|insecure-direct-object-references|Insecure direct object references
+P|url-based-access-control-can-be-circumvented|URL-based access control can be circumvented
+P|method-based-access-control-can-be-circumvented|Method-based access control can be circumvented
+#authentication/password-based Authentication
+A|username-enumeration-via-different-responses|Username enumeration via different responses
+P|username-enumeration-via-subtly-different-responses|Username enumeration via subtly different responses
+P|username-enumeration-via-response-timing|Username enumeration via response timing
+P|broken-bruteforce-protection-ip-block|Broken brute-force protection, IP block
+#authentication/multi-factor Authentication
+A|2fa-simple-bypass|2FA simple bypass
+P|2fa-broken-logic|2FA broken logic
+#authentication/other-mechanisms Authentication
+A|password-reset-broken-logic|Password reset broken logic
+P|brute-forcing-a-stay-logged-in-cookie|Brute-forcing a stay-logged-in cookie
+#websockets WebSockets
+A|manipulating-messages-to-exploit-vulnerabilities|Manipulating WebSocket messages to exploit vulnerabilities
+#deserialization/exploiting Deserialization
+A|deserialization-modifying-serialized-objects|Modifying serialized objects
+P|deserialization-modifying-serialized-data-types|Modifying serialized data types
+#information-disclosure/exploiting Information Disclosure
+A|infoleak-in-error-messages|Information disclosure in error messages
+A|infoleak-on-debug-page|Information disclosure on debug page
+A|infoleak-via-backup-files|Source code disclosure via backup files
+A|infoleak-authentication-bypass|Authentication bypass via information disclosure
+P|infoleak-in-version-control-history|Information disclosure in version control history
+#logic-flaws/examples Business Logic
+A|logic-flaws-excessive-trust-in-client-side-controls|Excessive trust in client-side controls
+A|logic-flaws-high-level|High-level logic vulnerability
+A|logic-flaws-inconsistent-security-controls|Inconsistent security controls
+A|logic-flaws-flawed-enforcement-of-business-rules|Flawed enforcement of business rules
+#oauth OAuth
+A|oauth-authentication-bypass-via-oauth-implicit-flow|Authentication bypass via OAuth implicit flow
+#file-upload File Upload
+A|file-upload-remote-code-execution-via-web-shell-upload|Remote code execution via web shell upload
+A|file-upload-web-shell-upload-via-content-type-restriction-bypass|Web shell upload via Content-Type restriction bypass
+P|file-upload-web-shell-upload-via-path-traversal|Web shell upload via path traversal
+P|file-upload-web-shell-upload-via-extension-blacklist-bypass|Web shell upload via extension blacklist bypass
+P|file-upload-web-shell-upload-via-obfuscated-file-extension|Web shell upload via obfuscated file extension
+#jwt JWT
+A|jwt-authentication-bypass-via-unverified-signature|JWT authentication bypass via unverified signature
+A|jwt-authentication-bypass-via-flawed-signature-verification|JWT authentication bypass via flawed signature verification
+P|jwt-authentication-bypass-via-weak-signing-key|JWT authentication bypass via weak signing key
+#graphql GraphQL
+A|graphql-reading-private-posts|Accessing private GraphQL posts
+P|graphql-accidental-field-exposure|Accidental exposure of private GraphQL fields
+#race-conditions Race Condition
+A|race-conditions-limit-overrun|Limit overrun race conditions
+#nosql-injection NoSQLi
+A|nosql-injection-detection|Detecting NoSQL injection
+A|nosql-injection-bypass-authentication|Exploiting NoSQL operator injection to bypass authentication
+#api-testing API
+A|exploiting-api-endpoint-using-documentation|Exploiting an API endpoint using documentation
+P|exploiting-unused-api-endpoint|Finding and exploiting an unused API endpoint

@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@custom-variant light (&:is(.light *));
+
+:root {
+  color-scheme: dark;
+  --bg: #0a0a0b;
+  --sidebar: #0d0d0f;
+  --panel: #131315;
+  --raised: #1c1c1f;
+  --line: #2a2a2e;
+  --line-strong: #56565e;
+  --ink: #f2f0ef;
+  --muted: #a8a4a3;
+  --faint: #8b8786;
+  --accent: #d92b16;
+  --accent-hover: #c02410;
+  --accent-ink: #ff6b57;
+  --mark: #e5391f;
+  --mark-dim: #7d2a1e;
+  --ok: #4fc38a;
+  --warn: #e5a83b;
+  --hard: #f07f3c;
+  --insane: #b79bff;
+  --heat-0: #1c1c1f;
+  --heat-1: #4a1710;
+  --heat-2: #8a2316;
+  --heat-3: #d03820;
+  --heat-4: #ff7a63;
+  --bar: #5f5c5e;
+}
+
+:root.light {
+  color-scheme: light;
+  --bg: #f6f5f5;
+  --sidebar: #ffffff;
+  --panel: #ffffff;
+  --raised: #f1efef;
+  --line: #dedbda;
+  --line-strong: #8f8987;
+  --ink: #171516;
+  --muted: #575251;
+  --faint: #6b6563;
+  --accent-ink: #b92310;
+  --mark: #d92b16;
+  --mark-dim: #eda497;
+  --ok: #17774a;
+  --warn: #8a5a00;
+  --hard: #b04a0c;
+  --insane: #6b46c9;
+  --heat-0: #ebe8e7;
+  --heat-1: #f8c9bf;
+  --heat-2: #ef8d7a;
+  --heat-3: #d6402a;
+  --heat-4: #8f1a09;
+  --bar: #a39e9c;
+}
+
+@theme inline {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-bg: var(--bg);
+  --color-sidebar: var(--sidebar);
+  --color-panel: var(--panel);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-ink: var(--accent-ink);
+  --color-mark: var(--mark);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-hard: var(--hard);
+  --color-insane: var(--insane);
+
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, Menlo, Consolas, monospace;
+
+  --radius-*: initial;
+  --radius-sm: 2px;
+  --radius-md: 3px;
+}
+
+@layer base {
+  * {
+    border-color: var(--line);
+  }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  button:not(:disabled),
+  select,
+  [role="button"] {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent-ink);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--accent);
+    color: #fff;
+  }
+}
+
+/* Khung ngoặc bốn góc: chi tiết nhận diện, chỉ dùng cho panel quan trọng nhất của mỗi màn hình. */
+@utility bracketed {
+  --b: var(--line-strong);
+  &::after {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    pointer-events: none;
+    background:
+      linear-gradient(var(--b), var(--b)) 0 0 / 12px 1px,
+      linear-gradient(var(--b), var(--b)) 0 0 / 1px 12px,
+      linear-gradient(var(--b), var(--b)) 100% 0 / 12px 1px,
+      linear-gradient(var(--b), var(--b)) 100% 0 / 1px 12px,
+      linear-gradient(var(--b), var(--b)) 0 100% / 12px 1px,
+      linear-gradient(var(--b), var(--b)) 0 100% / 1px 12px,
+      linear-gradient(var(--b), var(--b)) 100% 100% / 12px 1px,
+      linear-gradient(var(--b), var(--b)) 100% 100% / 1px 12px;
+    background-repeat: no-repeat;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,11 @@
+web: ultratech1 ignite easyctf picklerick dogcat blog nahamstore marketplace bookstoreoc sqhell thatstheticket corridor takeover md2pdf capture prioritise raceconditions lightroom thestickershop lofi whyhackme glitch agentt wekorra jason magician cmspit wordpresscve202129447 vulnnet1 convertmyvideo rabbitstore kitty umbrella poster creative sch3mad3mon
+ad: attacktivedirectory vulnnetroasted vulnnetactive raz0rblack fusioncorp enterprise soupedecode01 ra crocccrew
+network: blue kenobi vulnversity relevant blueprint anthem internal h4cked vulnnetinternal gatekeeper
+reversing: reverselfiles classicpasswd 0x41haz compiled dearqa jvmreverseengineering basicmalwarere reloaded
+pwn: pwn101 binaryheaven obscured
+crypto: crackthehash crackthehashlevel2 breakrsa w1seguy flip cryptofailures cicada3301vol1 crylo4a
+forensics: memoryforensics investigatingwindows2 investigatingwindows3 autopsy2ze0 c2carnage juicydetails mastermindsxlq forensics securityfootage revilcorp dunklematerieptxc9 extractedroom
+osint: ohsint searchlightosint sakura geolocatingimages somesint
+misc: c4ptur3th3fl4g ctfcollectionvol1 ctfcollectionvol2 ninjaskills toolboxvim
+privesc: linuxprivesc windows10privesc agentsudoctf brooklynninenine rrootme bruteit cyborgt8 startup 0day
+boot2root: wgelctf tomghost lianyu bsidesgtanonforce bsidesgtthompson bsidesgtlibrary bsidesgtdav overpass cowboyhacker easypeasyctf gamingserver chillhack anonymous wonderland lookingglass yearoftherabbit jackofalltrades boilerctf2 cmess goldeneye kiba source smaggrotto colddboxeasy archangel teamcw mustacchio ide gallery666 opacity valleype techsupp0rt1 whiterose silverplatter billing publisher pyrat cyberlensp6 mkingdom airplane allinonemj biohazard watcher smol robots clocky mountaineerlinux
